@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/boost-thanks)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Events` `Boost` `Embed` `guildMemberUpdate` `Bot` `Code`
+`Discord` `discord.js` `Events` `Boost` `Embed` `guildMemberUpdate` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `guildMemberUpdate.js` file inside the `events` folder
