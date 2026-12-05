@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/boost-thanks)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Events` `Boost` `Embed` `guildMemberUpdate` `Bot` `Code`
 
 ## 🚀 Setup
