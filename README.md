@@ -2,7 +2,7 @@
 
 > An event that watches member updates, and when someone boosts the server it sends a tidy thank-you message in the system messages channel or a channel you choose, with the current boost count.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/boost-thanks)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/boost-thanks)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Events` `Boost` `Embed` `guildMemberUpdate` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`guildMemberUpdate.js`](guildMemberUpdate.js).
 حدث يراقب تحديث الأعضاء، ولما أحد يعمل بوست للسيرفر يرسل رسالة شكر منسّقة في روم رسائل النظام أو روم تحدده، مع عدد البوستات الحالي.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/boost-thanks/releases)
